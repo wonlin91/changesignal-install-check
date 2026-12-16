@@ -1,0 +1,1 @@
+# changesignal-install-check
