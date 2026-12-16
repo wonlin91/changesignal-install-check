@@ -1,0 +1,7 @@
+modules:
+  - name: backend
+    owner: wonlin91
+    paths: ["backend/"]
+  - name: frontend
+    owner: LiLOUIS0803
+    paths: ["frontend/"]
